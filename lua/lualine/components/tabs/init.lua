@@ -175,7 +175,13 @@ end
 
 vim.cmd([[
   function! LualineSwitchTab(tabnr, mouseclicks, mousebutton, modifiers)
-    execute a:tabnr . "tabnext"
+    if a:mousebutton ==# 'm'
+      if tabpagenr('$') > 1
+        execute a:tabnr . "tabclose"
+      endif
+    else
+      execute a:tabnr . "tabnext"
+    endif
   endfunction
 
   function! LualineRenameTab(...)
