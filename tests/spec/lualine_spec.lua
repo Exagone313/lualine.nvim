@@ -39,6 +39,8 @@ describe('Lualine', function()
             'CursorMoved',
             'CursorMovedI',
             'ModeChanged',
+            'TabClosed',
+            'TabNew',
           },
         },
       },

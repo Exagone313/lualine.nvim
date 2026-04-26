@@ -167,6 +167,8 @@ require('lualine').setup {
         'CursorMoved',
         'CursorMovedI',
         'ModeChanged',
+        'TabClosed',
+        'TabNew',
       },
     }
   },
@@ -433,6 +435,8 @@ options = {
       'CursorMoved',
       'CursorMovedI',
       'ModeChanged',
+      'TabClosed',
+      'TabNew',
     },
                                -- Also you can force lualine's refresh by calling refresh function
                                -- like require('lualine').refresh()

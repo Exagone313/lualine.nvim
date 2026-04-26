@@ -36,6 +36,8 @@ local config = {
         'CursorMoved',
         'CursorMovedI',
         'ModeChanged',
+        'TabClosed',
+        'TabNew',
       },
     },
   },
